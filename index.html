@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>You Are My Love ♥ Our Story</title>
+  <meta name="description" content="A little corner of the internet made with all my love, for the cutest girl in my world.">
+  <meta name="theme-color" content="#ff4f8b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%99%A5%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <noscript><style>.loader,.intro{display:none}.js .reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-heart">♥</div>
+    <p>Loading our love story...</p>
+  </div>
+
+  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="A little world made for you">
+    <div class="intro-glow ig-1" aria-hidden="true"></div>
+    <div class="intro-glow ig-2" aria-hidden="true"></div>
+    <span class="intro-heart ih-1" aria-hidden="true">♥</span>
+    <span class="intro-heart ih-2" aria-hidden="true">♥</span>
+    <span class="intro-heart ih-3" aria-hidden="true">✦</span>
+    <span class="intro-heart ih-4" aria-hidden="true">♥</span>
+    <div class="intro-inner">
+      <p class="intro-kicker">a little something, made only for you</p>
+      <h1 class="intro-title">For you,<span>my love</span></h1>
+      <div class="intro-lines">
+        <p>Some stories are written by fate.</p>
+        <p>Ours is my favourite one.</p>
+      </div>
+      <p class="intro-note">memories &nbsp;·&nbsp; whispers &nbsp;·&nbsp; promises &nbsp;·&nbsp; forever</p>
+      <button class="btn intro-btn" id="enter-btn">Open our little world <span aria-hidden="true">♥</span></button>
+      <p class="intro-hint">best experienced with the music on</p>
+    </div>
+    <button class="intro-skip" id="intro-skip">skip →</button>
+  </div>
+
+  <canvas id="hearts-canvas" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="nav-logo" aria-label="Us, back to top">Us <span aria-hidden="true">♥</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#story">Story</a>
+      <a href="#moments">Moments</a>
+      <a href="#whispers">Whispers</a>
+      <a href="#reasons">Reasons</a>
+      <a href="#letter">Letter</a>
+      <a href="#forever">Forever</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+      <div class="blob blob-3" aria-hidden="true"></div>
+
+      <span class="hero-float-heart hfh-1" aria-hidden="true">♥</span>
+      <span class="hero-float-heart hfh-2" aria-hidden="true">♥</span>
+      <span class="hero-float-heart hfh-3" aria-hidden="true">♥</span>
+      <span class="hero-float-heart hfh-4" aria-hidden="true">♥</span>
+      <span class="hero-float-heart hfh-5" aria-hidden="true">✦</span>
+
+      <div class="hero-polaroids" aria-hidden="true">
+        <figure class="hero-photo hp-1">
+          <img src="images/thumbs/photo-01.jpg" alt="">
+          <figcaption>my cutest</figcaption>
+        </figure>
+        <figure class="hero-photo hp-2">
+          <img src="images/thumbs/photo-13.jpg" alt="">
+          <figcaption>my safest place</figcaption>
+        </figure>
+        <figure class="hero-photo hp-3">
+          <img src="images/thumbs/photo-14.jpg" alt="">
+          <figcaption>my forever</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow"><span aria-hidden="true">♥</span> for the cutest girl in my universe <span aria-hidden="true">♥</span></p>
+        <h1 class="hero-title">
+          <span class="hero-you">You are my</span>
+          <span class="hero-script">love</span>
+        </h1>
+        <p class="hero-type">
+          <span class="type-prefix">my</span>
+          <span class="type-word" id="typewriter">cutest</span>
+          <span class="caret" aria-hidden="true"></span>
+        </p>
+        <p class="hero-sub">Every heartbeat of mine whispers your name. This little corner of the internet was built with all my love, only for you.</p>
+        <div class="hero-actions">
+          <a href="#moments" class="btn btn-primary">Our Moments <span aria-hidden="true">♥</span></a>
+          <a href="#letter" class="btn btn-ghost">A letter for you</a>
+        </div>
+      </div>
+
+      <a href="#moments" class="scroll-hint">
+        <span aria-hidden="true"></span>
+        scroll with me
+      </a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-group">
+          <span>You are my love</span><span class="m-heart">♥</span>
+          <span>my cutest</span><span class="m-heart">♥</span>
+          <span>my safest place</span><span class="m-heart">♥</span>
+          <span>my forever</span><span class="m-heart">♥</span>
+          <span>You are my love</span><span class="m-heart">♥</span>
+          <span>my cutest</span><span class="m-heart">♥</span>
+          <span>my safest place</span><span class="m-heart">♥</span>
+          <span>my forever</span><span class="m-heart">♥</span>
+          <span>You are my love</span><span class="m-heart">♥</span>
+          <span>my cutest</span><span class="m-heart">♥</span>
+          <span>my safest place</span><span class="m-heart">♥</span>
+          <span>my forever</span><span class="m-heart">♥</span>
+        </span>
+        <span class="marquee-group">
+          <span>You are my love</span><span class="m-heart">♥</span>
+          <span>my cutest</span><span class="m-heart">♥</span>
+          <span>my safest place</span><span class="m-heart">♥</span>
+          <span>my forever</span><span class="m-heart">♥</span>
+          <span>You are my love</span><span class="m-heart">♥</span>
+          <span>my cutest</span><span class="m-heart">♥</span>
+          <span>my safest place</span><span class="m-heart">♥</span>
+          <span>my forever</span><span class="m-heart">♥</span>
+          <span>You are my love</span><span class="m-heart">♥</span>
+          <span>my cutest</span><span class="m-heart">♥</span>
+          <span>my safest place</span><span class="m-heart">♥</span>
+          <span>my forever</span><span class="m-heart">♥</span>
+        </span>
+      </div>
+    </div>
+
+    <section class="section story" id="story">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">a story only our hearts know</p>
+          <h2 class="section-title">Our little <span class="script">story</span></h2>
+          <p class="section-sub">Some chapters are written by destiny. Ours is the one I would read a thousand times and still smile at the ending.</p>
+          <div class="ornament" aria-hidden="true"><span></span>♥<span></span></div>
+        </header>
+
+        <div class="story-timeline">
+          <article class="story-chapter reveal">
+            <div class="chapter-marker" aria-hidden="true">01</div>
+            <div class="chapter-copy">
+              <p class="chapter-kicker">chapter one</p>
+              <h3>Where it all <span class="script">began</span></h3>
+              <p>Somewhere in the middle of an ordinary day, the universe quietly changed the direction of my life. I did not know it then, but I had just met my favourite person.</p>
+            </div>
+            <figure class="chapter-photo">
+              <span class="chapter-tape" aria-hidden="true"></span>
+              <img src="images/thumbs/photo-11.jpg" alt="A memory from where our story began" loading="lazy">
+              <figcaption>where it all began</figcaption>
+            </figure>
+          </article>
+
+          <article class="story-chapter reveal">
+            <div class="chapter-marker" aria-hidden="true">02</div>
+            <div class="chapter-copy">
+              <p class="chapter-kicker">chapter two</p>
+              <h3>The day you became my <span class="script">home</span></h3>
+              <p>It was not a big moment. Just your smile, your voice, the way you made everything feel lighter. Somewhere between those little seconds, my heart quietly decided on you.</p>
+            </div>
+            <figure class="chapter-photo">
+              <span class="chapter-tape" aria-hidden="true"></span>
+              <img src="images/thumbs/photo-10.jpg" alt="A memory of the day you became my home" loading="lazy">
+              <figcaption>my safest place</figcaption>
+            </figure>
+          </article>
+
+          <article class="story-chapter reveal">
+            <div class="chapter-marker" aria-hidden="true">03</div>
+            <div class="chapter-copy">
+              <p class="chapter-kicker">chapter three</p>
+              <h3>A thousand little <span class="script">things</span></h3>
+              <p>The way you laugh at your own jokes. The way you care without being asked. The way you turn simple days into memories. I fell for all of it, and I keep falling.</p>
+            </div>
+            <figure class="chapter-photo">
+              <span class="chapter-tape" aria-hidden="true"></span>
+              <img src="images/thumbs/photo-06.jpg" alt="A memory of a thousand little things I love about you" loading="lazy">
+              <figcaption>a thousand little things</figcaption>
+            </figure>
+          </article>
+
+          <article class="story-chapter reveal">
+            <div class="chapter-marker" aria-hidden="true">04</div>
+            <div class="chapter-copy">
+              <p class="chapter-kicker">chapter four</p>
+              <h3>And now… <span class="script">forever</span></h3>
+              <p>Now I cannot imagine a tomorrow that does not have you in it. You are my love, my cutest, my safest place, my forever. And this is only the beginning.</p>
+            </div>
+            <figure class="chapter-photo">
+              <span class="chapter-tape" aria-hidden="true"></span>
+              <img src="images/thumbs/photo-02.jpg" alt="A memory of us, forever" loading="lazy">
+              <figcaption>us, forever</figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section moments" id="moments">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">our little museum of memories</p>
+          <h2 class="section-title">Our <span class="script">Moments</span></h2>
+          <p class="section-sub">Every picture here is a heartbeat I saved just for us. Tap any memory to live in it for a moment.</p>
+          <div class="ornament" aria-hidden="true"><span></span>♥<span></span></div>
+        </header>
+
+        <div class="gallery reveal">
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: You are my love, my luck, my whole world." data-full="images/full/photo-01.jpg" data-caption="You are my love, my luck, my whole world.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-01.jpg" alt="You are my love, my luck, my whole world." loading="lazy">
+            <figcaption>You are my love, my luck, my whole world.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: Every picture with you is my favourite picture." data-full="images/full/photo-02.jpg" data-caption="Every picture with you is my favourite picture.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-02.jpg" alt="Every picture with you is my favourite picture." loading="lazy">
+            <figcaption>Every picture with you is my favourite picture.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: My cutest hello and my hardest goodbye." data-full="images/full/photo-06.jpg" data-caption="My cutest hello and my hardest goodbye.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-06.jpg" alt="My cutest hello and my hardest goodbye." loading="lazy">
+            <figcaption>My cutest hello and my hardest goodbye.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: You are my safest place in this whole wide world." data-full="images/full/photo-08.jpg" data-caption="You are my safest place in this whole wide world.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-08.jpg" alt="You are my safest place in this whole wide world." loading="lazy">
+            <figcaption>You are my safest place in this whole wide world.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: I could look at you forever and still need one more second." data-full="images/full/photo-13.jpg" data-caption="I could look at you forever and still need one more second.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-13.jpg" alt="I could look at you forever and still need one more second." loading="lazy">
+            <figcaption>I could look at you forever and still need one more second.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: My heart smiles every single time you walk in." data-full="images/full/photo-03.jpg" data-caption="My heart smiles every single time you walk in.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-03.jpg" alt="My heart smiles every single time you walk in." loading="lazy">
+            <figcaption>My heart smiles every single time you walk in.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: You turned my ordinary days into little celebrations." data-full="images/full/photo-10.jpg" data-caption="You turned my ordinary days into little celebrations.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-10.jpg" alt="You turned my ordinary days into little celebrations." loading="lazy">
+            <figcaption>You turned my ordinary days into little celebrations.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: Some people find love. I found my home." data-full="images/full/photo-14.jpg" data-caption="Some people find love. I found my home.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-14.jpg" alt="Some people find love. I found my home." loading="lazy">
+            <figcaption>Some people find love. I found my home.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: Being with you feels like the first day of spring." data-full="images/full/photo-04.jpg" data-caption="Being with you feels like the first day of spring.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-04.jpg" alt="Being with you feels like the first day of spring." loading="lazy">
+            <figcaption>Being with you feels like the first day of spring.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: You are the best part of every single day." data-full="images/full/photo-09.jpg" data-caption="You are the best part of every single day.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-09.jpg" alt="You are the best part of every single day." loading="lazy">
+            <figcaption>You are the best part of every single day.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: My favourite place in the universe is right beside you." data-full="images/full/photo-16.jpg" data-caption="My favourite place in the universe is right beside you.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-16.jpg" alt="My favourite place in the universe is right beside you." loading="lazy">
+            <figcaption>My favourite place in the universe is right beside you.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: Every moment with you becomes a memory I want to keep forever." data-full="images/full/photo-05.jpg" data-caption="Every moment with you becomes a memory I want to keep forever.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-05.jpg" alt="Every moment with you becomes a memory I want to keep forever." loading="lazy">
+            <figcaption>Every moment with you becomes a memory I want to keep forever.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: You are my calm in every storm." data-full="images/full/photo-07.jpg" data-caption="You are my calm in every storm.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-07.jpg" alt="You are my calm in every storm." loading="lazy">
+            <figcaption>You are my calm in every storm.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: My forever began the day I met you." data-full="images/full/photo-11.jpg" data-caption="My forever began the day I met you.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-11.jpg" alt="My forever began the day I met you." loading="lazy">
+            <figcaption>My forever began the day I met you.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: I love you more than yesterday, less than tomorrow." data-full="images/full/photo-15.jpg" data-caption="I love you more than yesterday, less than tomorrow.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-15.jpg" alt="I love you more than yesterday, less than tomorrow." loading="lazy">
+            <figcaption>I love you more than yesterday, less than tomorrow.</figcaption>
+          </figure>
+          <figure class="polaroid" tabindex="0" role="button" aria-label="Open memory: Of all the hearts in the world, mine chose yours." data-full="images/full/photo-12.jpg" data-caption="Of all the hearts in the world, mine chose yours.">
+            <span class="tape" aria-hidden="true"></span>
+            <img src="images/thumbs/photo-12.jpg" alt="Of all the hearts in the world, mine chose yours." loading="lazy">
+            <figcaption>Of all the hearts in the world, mine chose yours.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section whispers" id="whispers">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">things my heart keeps saying</p>
+          <h2 class="section-title">Little love <span class="script">whispers</span></h2>
+          <p class="section-sub">Soft words, saved for the quiet moments when you need to remember how loved you are.</p>
+          <div class="ornament" aria-hidden="true"><span></span>♥<span></span></div>
+        </header>
+
+        <div class="quote-card reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p class="quote-text" id="quote-text">In your smile, I see something more beautiful than the stars.</p>
+          <div class="quote-dots" id="quote-dots" aria-label="Choose a love whisper"></div>
+          <span class="quote-spark qs-1" aria-hidden="true">♥</span>
+          <span class="quote-spark qs-2" aria-hidden="true">✦</span>
+          <span class="quote-spark qs-3" aria-hidden="true">♥</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reasons" id="reasons">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">a very small list of a very big feeling</p>
+          <h2 class="section-title">Reasons I <span class="script">love you</span></h2>
+          <p class="section-sub">Tap each card, my love. This is only the beginning of a list that never ends.</p>
+          <div class="ornament" aria-hidden="true"><span></span>♥<span></span></div>
+        </header>
+
+        <div class="reasons-grid">
+          <div class="flip-card reveal" tabindex="0" role="button" aria-label="Flip card: Your smile">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon" aria-hidden="true">♥</span>
+                <h3>Your smile</h3>
+                <p>tap to open</p>
+              </div>
+              <div class="flip-back">
+                <p>It lights up every dark corner of my world.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0" role="button" aria-label="Flip card: Your eyes">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon" aria-hidden="true">✦</span>
+                <h3>Your eyes</h3>
+                <p>tap to open</p>
+              </div>
+              <div class="flip-back">
+                <p>The safest place I have ever looked into.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0" role="button" aria-label="Flip card: Your laugh">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon" aria-hidden="true">♪</span>
+                <h3>Your laugh</h3>
+                <p>tap to open</p>
+              </div>
+              <div class="flip-back">
+                <p>My favourite song, playing on repeat forever.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0" role="button" aria-label="Flip card: Your heart">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon" aria-hidden="true">❀</span>
+                <h3>Your heart</h3>
+                <p>tap to open</p>
+              </div>
+              <div class="flip-back">
+                <p>So kind, so pure, so beautifully yours.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0" role="button" aria-label="Flip card: Your hugs">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon" aria-hidden="true">∞</span>
+                <h3>Your hugs</h3>
+                <p>tap to open</p>
+              </div>
+              <div class="flip-back">
+                <p>Home has a shape, and it fits perfectly in your arms.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal" tabindex="0" role="button" aria-label="Flip card: Your everything">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon" aria-hidden="true">✧</span>
+                <h3>Your everything</h3>
+                <p>tap to open</p>
+              </div>
+              <div class="flip-back">
+                <p>I could list a thousand reasons and still not be done.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section secret" id="secret">
+      <div class="container">
+        <div class="secret-box reveal">
+          <span class="secret-spark ss-1" aria-hidden="true">♥</span>
+          <span class="secret-spark ss-2" aria-hidden="true">✦</span>
+          <span class="secret-spark ss-3" aria-hidden="true">♥</span>
+          <p class="eyebrow">okay… one tiny secret</p>
+          <h2 class="section-title">There is something I never <span class="script">told you</span></h2>
+          <p class="secret-teaser">I have been keeping a little secret in my heart. Promise you will not laugh?</p>
+          <button class="secret-heart-btn" id="secret-btn" aria-haspopup="dialog" aria-controls="secret-modal">
+            <span class="secret-heart" aria-hidden="true">♥</span>
+            <span class="secret-heart-label">unlock the secret</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="letter-blob" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">sealed with a thousand kisses</p>
+          <h2 class="section-title">A letter from my <span class="script">heart</span></h2>
+          <p class="section-sub">Some feelings are too big for a text message. So I wrote them down, just for you.</p>
+          <div class="ornament" aria-hidden="true"><span></span>♥<span></span></div>
+        </header>
+
+        <div class="envelope-wrap reveal">
+          <button class="envelope" id="open-letter" aria-haspopup="dialog" aria-controls="letter-modal" aria-expanded="false" aria-label="Open the love letter">
+            <span class="env-back" aria-hidden="true"></span>
+            <span class="env-side env-side-left" aria-hidden="true"></span>
+            <span class="env-side env-side-right" aria-hidden="true"></span>
+            <span class="env-front" aria-hidden="true"></span>
+            <span class="env-flap" aria-hidden="true"></span>
+            <span class="env-seal" aria-hidden="true">♥</span>
+            <span class="env-to" aria-hidden="true">to my love</span>
+          </button>
+          <p class="env-hint">Tap the envelope to open my heart</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wish" id="wish">
+      <div class="wish-blob" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">close your eyes for a second</p>
+          <h2 class="section-title">Make a <span class="script">wish</span></h2>
+          <p class="section-sub">Whatever you wish for, I will spend forever trying to make it come true.</p>
+          <div class="ornament" aria-hidden="true"><span></span>♥<span></span></div>
+        </header>
+
+        <div class="wish-card reveal" id="wish-card">
+          <div class="candles" id="candles">
+            <button class="candle" type="button" aria-label="Light candle one" aria-pressed="false">
+              <span class="flame" aria-hidden="true"></span>
+              <span class="wick" aria-hidden="true"></span>
+              <span class="wax" aria-hidden="true"></span>
+            </button>
+            <button class="candle" type="button" aria-label="Light candle two" aria-pressed="false">
+              <span class="flame" aria-hidden="true"></span>
+              <span class="wick" aria-hidden="true"></span>
+              <span class="wax" aria-hidden="true"></span>
+            </button>
+            <button class="candle" type="button" aria-label="Light candle three" aria-pressed="false">
+              <span class="flame" aria-hidden="true"></span>
+              <span class="wick" aria-hidden="true"></span>
+              <span class="wax" aria-hidden="true"></span>
+            </button>
+          </div>
+          <p class="wish-hint" id="wish-hint">Tap the candles to light them, then close your eyes and make a wish.</p>
+          <button class="btn btn-primary" id="wish-btn">I made a wish ♥</button>
+          <p class="wish-message" id="wish-message" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section forever" id="forever">
+      <div class="forever-glow fg-1" aria-hidden="true"></div>
+      <div class="forever-glow fg-2" aria-hidden="true"></div>
+      <div class="container">
+        <div class="forever-heart-wrap reveal">
+          <span class="orbit-heart oh-1" aria-hidden="true">♥</span>
+          <span class="orbit-heart oh-2" aria-hidden="true">✦</span>
+          <span class="orbit-heart oh-3" aria-hidden="true">♥</span>
+          <span class="orbit-heart oh-4" aria-hidden="true">✦</span>
+          <svg class="big-heart" viewBox="0 0 100 100" role="img" aria-label="A glowing heart">
+            <defs>
+              <linearGradient id="heartGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ff8fbd"/>
+                <stop offset="45%" stop-color="#ff4f8b"/>
+                <stop offset="100%" stop-color="#b06bff"/>
+              </linearGradient>
+            </defs>
+            <path d="M50 88 C 20 66, 5 47, 5 30 C 5 15, 17 5, 30 5 C 39 5, 47 10, 50 17 C 53 10, 61 5, 70 5 C 83 5, 95 15, 95 30 C 95 47, 80 66, 50 88 Z" fill="url(#heartGrad)"/>
+          </svg>
+        </div>
+
+        <header class="section-head forever-head reveal">
+          <p class="eyebrow">and this is only the beginning</p>
+          <h2 class="section-title">Forever <span class="script">&amp; always</span></h2>
+          <p class="section-sub">You are my love, my cutest, my safest place, my forever. Every version of me will always choose every version of you.</p>
+        </header>
+
+        <div class="forever-question-wrap reveal">
+          <h3 class="forever-question" id="forever-question">Do you love me too?</h3>
+          <div class="answer-zone" id="answer-zone">
+            <button class="btn btn-yes" id="yes-btn">Yes, always ♥</button>
+            <button class="btn btn-no" id="no-btn">No</button>
+          </div>
+        </div>
+
+        <div class="love-meter-wrap reveal">
+          <p class="love-meter-label">How much do I love you?</p>
+          <div class="love-meter"><div class="love-meter-fill" id="love-fill"></div></div>
+          <p class="love-percent" id="love-percent">0%</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-script">Made with all my love, only for you.</p>
+    <p class="footer-note">You are my love <span aria-hidden="true">♥</span> my cutest <span aria-hidden="true">♥</span> my safest place <span aria-hidden="true">♥</span> my forever</p>
+    <div class="footer-heart" aria-hidden="true">♥</div>
+    <button class="replay-btn" id="replay-btn" type="button">Replay our journey ↻</button>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Photo viewer">
+    <button class="lb-close" id="lb-close" aria-label="Close photo viewer">×</button>
+    <button class="lb-prev" id="lb-prev" aria-label="Previous photo">‹</button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="">
+      <figcaption class="lb-caption" id="lb-caption"></figcaption>
+    </figure>
+    <button class="lb-next" id="lb-next" aria-label="Next photo">›</button>
+  </div>
+
+  <div class="letter-modal" id="letter-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="A love letter for you">
+    <article class="letter-paper">
+      <button class="letter-close" id="close-letter" aria-label="Close the letter">×</button>
+      <h2 class="letter-greeting">My dearest love,</h2>
+      <p>Somewhere between all the laughs, the silly fights, the late-night talks and the quiet little moments, you became my whole world. You are the first thought of my morning and the last wish of my night.</p>
+      <p>Thank you for being my cutest, my calm, my safest place. Thank you for loving me on the days I am easy to love, and on the days I am not. With you, even the most ordinary day feels like a celebration.</p>
+      <p>If I had a thousand lifetimes, I would choose you in every single one of them. You are not just my love, you are my home.</p>
+      <p>Forever and always, yours.</p>
+      <p class="letter-sign">with all my heart,<em>Your biggest fan ♥</em></p>
+    </article>
+  </div>
+
+  <div class="secret-modal" id="secret-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="A tiny secret">
+    <div class="secret-note">
+      <button class="secret-close" id="close-secret" aria-label="Close the secret">×</button>
+      <p class="secret-kicker">you found it…</p>
+      <h2 class="secret-title">You have always been my favourite person.</h2>
+      <p>Long before I ever said it out loud, my heart had already chosen you. You are my biggest weakness, my safest place, and the best thing that has ever happened to me.</p>
+      <p>And yes — I still smile at my phone every single time your name appears.</p>
+      <p class="secret-sign">keep this between us, okay? ♥</p>
+    </div>
+  </div>
+
+  <button class="music-toggle" id="music-toggle" aria-label="Play background music" aria-pressed="false" title="A little love song for you">
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="music-text">music</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
