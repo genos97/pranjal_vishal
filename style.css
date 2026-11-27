@@ -2205,6 +2205,26 @@ body.modal-open {
   background: #f6e6ee;
 }
 
+.story-chapter:nth-child(1) .chapter-photo img,
+.chapter-photo img.crop-ch1 {
+  object-position: center 15%;
+}
+
+.story-chapter:nth-child(2) .chapter-photo img,
+.chapter-photo img.crop-ch2 {
+  object-position: center 65%;
+}
+
+.story-chapter:nth-child(3) .chapter-photo img,
+.chapter-photo img.crop-ch3 {
+  object-position: center 82%;
+}
+
+.story-chapter:nth-child(4) .chapter-photo img,
+.chapter-photo img.crop-ch4 {
+  object-position: center 35%;
+}
+
 .chapter-photo figcaption {
   padding-top: 10px;
   font-family: var(--font-hand);
